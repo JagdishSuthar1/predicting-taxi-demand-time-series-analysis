@@ -3,12 +3,6 @@
 ## Overview
 This project implements an end-to-end framework for forecasting taxi demand using time series analysis techniques. We develop and compare multiple approaches including deep learning models (LSTM and GRU) and classical statistical methods (ARIMA) to predict taxi demand patterns based on historical data from the NYC Taxi and Limousine Commission (TLC).
 
-## Authors
-- Abhimanyu Gupta (B22BB001)
-- Raj Vijayvargia (B22AI064)
-- Jagdish Suthar (B22AI067)
-- Anuj Chincholikar (B22ES018)
-
 ## Dataset
 The project utilizes the NYC TLC 2025 yellow taxi trip data in parquet format. This dataset contains rich temporal and spatial information including pickup/dropoff times, locations, fare amounts, and passenger counts.
 
